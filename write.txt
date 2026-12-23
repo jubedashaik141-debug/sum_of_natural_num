@@ -1,0 +1,3 @@
+f=open("list.txt", "w")
+f.write("Hello,Python programme")
+f.close()
